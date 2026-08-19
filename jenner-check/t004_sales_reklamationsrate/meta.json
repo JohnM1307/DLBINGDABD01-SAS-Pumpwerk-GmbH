@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sales_reklamationsrate",
+  "source_file": "Verkaufsanalyse.sas",
+  "source_blob_sha": "19e4a7fcf9c94e381063cc23127134b9fe6d4522",
+  "source_commit": "88a61a208f7ddf08c1c12b7a83ac779409f269e1",
+  "notes": "Sections 1-3 of Verkaufsanalyse.sas: import sales data, compute Reklamationsrate (complaint rate) per row, PROC MEANS CLASS Produkt Region. PROC IMPORT (xlsx) replaced with inline DATALINES sampled from kundenanalyse_pumpwerk_januar-april.xlsx (same columns/values, including the multi-word 'Pumpe A'/'Pumpe C' product names read with the & list-input modifier)."
+}

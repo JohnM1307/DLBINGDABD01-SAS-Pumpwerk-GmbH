@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sales_corr_folgekauf",
+  "source_file": "Verkaufsanalyse.sas",
+  "source_blob_sha": "19e4a7fcf9c94e381063cc23127134b9fe6d4522",
+  "source_commit": "88a61a208f7ddf08c1c12b7a83ac779409f269e1",
+  "notes": "Sections 8 and 12 of Verkaufsanalyse.sas: PROC CORR between Durchschnitliche Bewertung and Folgekaeufe, then PROC SQL group-by with ORDER BY desc to rank products by total Folgekaeufe, printed top-5. Inline DATALINES sampled from kundenanalyse_pumpwerk_januar-april.xlsx, same columns/values."
+}

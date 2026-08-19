@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T06:50:00Z",
+  "_captured_run_id": "r_a0992e70b4684a09995ddc8d692a7733",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sensordaten_gesamt (20 rows, 7 columns).",
+    "NOTE: Output dataset grenzen has 1 observations and 8 variables.",
+    "NOTE: Wrote ausreisser (3 rows, 29 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 29 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

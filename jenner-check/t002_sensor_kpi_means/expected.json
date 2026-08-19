@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T06:52:00Z",
+  "_captured_run_id": "r_e5e2ee08756e477182b44b08ce7a1339",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sensordaten_gesamt (10 rows, 7 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

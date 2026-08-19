@@ -1,0 +1,28 @@
+                                           Verkäufe nach Produkt und Region
+
+                                                   The FREQ Procedure
+
+Table of Produkt by Region
+
+Frequency
+
+Produkt |      Nord |       Ost |       Süd |      West |      Total
+--------+-----------+-----------+-----------+-----------+-----------
+Pumpe A |         1 |         1 |         1 |         0 |          3
+--------+-----------+-----------+-----------+-----------+-----------
+Pumpe B |         0 |         0 |         0 |         1 |          1
+--------+-----------+-----------+-----------+-----------+-----------
+Pumpe C |         1 |         0 |         2 |         1 |          4
+--------+-----------+-----------+-----------+-----------+-----------
+Total   |         2 |         1 |         3 |         2 |          8
+
+                                           Verkäufe nach Produkt und Region
+
+                                               Gesamtverkäufe je Region
+
+  Obs  Region  Gesamt_Stueckzahl
+    1  Nord                  180
+    2  Ost                   176
+    3  Süd                   263
+    4  West                  259
+
