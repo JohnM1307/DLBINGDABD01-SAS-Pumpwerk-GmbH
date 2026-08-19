@@ -1,0 +1,22 @@
+                                      Ø Reklamationsrate nach Produkt und Region
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Reklamationsrate
+
+                                                                 N
+                                          Produkt    Region    Obs       Mean
+                                          -----------------------------------
+                                          Pumpe A    Nord        1      0.047
+
+                                                     Ost         1      0.040
+
+                                                     Süd         1      0.047
+
+                                          Pumpe C    Nord        1      0.000
+
+                                                     Süd         2      0.000
+
+                                                     West        1      0.029
+                                          -----------------------------------
+

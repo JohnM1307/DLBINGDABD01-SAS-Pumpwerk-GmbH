@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sensor_cluster_viz",
+  "source_file": "Sensordatenanalyse.sas",
+  "source_blob_sha": "7d0016887a1111ee737983217412fa5e88adbfaf",
+  "source_commit": "88a61a208f7ddf08c1c12b7a83ac779409f269e1",
+  "notes": "Sections 5-7 of Sensordatenanalyse.sas: PROC SGPLOT boxplot per pumpe, PROC SGPLOT scatter (Drehzahl vs Durchfluss) grouped by pumpe, PROC FASTCLUS 3-cluster analysis, and a scatter of the cluster result. Inline DATALINES sampled from sensordaten_produktion_pumpwerk_pumpeA/B.xlsx; verified output byte-identical across two POSTs (no clustering nondeterminism at this sample size)."
+}

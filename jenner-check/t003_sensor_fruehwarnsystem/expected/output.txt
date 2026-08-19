@@ -1,0 +1,6 @@
+                                         Frühwarnsystem: Kritische Zeitfenster
+
+  Obs  count_wert  letzte_zeitpunkt  pumpe         Zeitstempel  delta_stunden                                         Warnung
+    3           3        2051337600  A      01JAN2025:08:00:00              1  FRÜHWARNUNG: Mehrere Anomalien in kurzer Zeit
+    7           3        2051391600  B      01JAN2025:23:00:00              2  FRÜHWARNUNG: Mehrere Anomalien in kurzer Zeit
+

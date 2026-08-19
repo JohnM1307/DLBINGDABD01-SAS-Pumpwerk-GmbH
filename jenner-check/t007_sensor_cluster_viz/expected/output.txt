@@ -1,0 +1,33 @@
+
+                                                 The FASTCLUS Procedure                                                 
+                                    Replace=FULL  Radius=0  Maxclusters=3  Maxiter=1                                    
+
+                                                    Cluster Summary                                                     
+
+Cluster     Frequency        RMS Std   Maximum Distance        Nearest       Centroid
+                           Deviation          from Seed        Cluster       Distance
+--------------------------------------------------------------------------------
+1                   2        42.3113            59.8373              3       547.3952
+2                   7         6.8269            18.8772              3       133.0593
+3                   1         0.0000             0.0000              2       133.0593
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+------------------------------------------------------------
+Drehzahl (RPM)      85.7237      18.7287       0.9523      19.9500
+Durchflussmenge (Liter/Minute)     268.4710      28.6428       0.9886      86.8546
+Spannung (Volt)       3.7947       3.1282       0.3204       0.4715
+Motortemperatur       2.6268       1.3553       0.7338       2.7567
+
+Overall R-Squared: 0.988420
+Pseudo F Statistic: 298.7578
+
+                                                     Cluster Means                                                      
+
+Cluster    Drehzahl (RPM) Durchflussmenge (Liter/Minute) Spannung (Volt) Motortemperatur
+----------------------------------------------------------------------
+1               1167.5000       850.0000       395.5000        42.0000
+2                967.8571       207.1429       393.0000        36.8571
+3                969.0000       340.0000       386.0000        35.0000
+

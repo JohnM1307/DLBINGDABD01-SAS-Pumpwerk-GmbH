@@ -1,0 +1,22 @@
+                    The CORR Procedure
+           2 Variables:    Durchschnitliche Bewertung   Folgekäufe
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Durchschnitliche Bewertung         8   3.75000   0.70711  30.00000   3.00000   5.00000
+Folgekäufe                         8   2.00000   0.75593  16.00000   1.00000   3.00000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+            Durchschnitliche Bewertung  Folgekäufe
+--------  --------  --------
+Durchschnitliche Bewertung   1.00000   0.26726
+              .       0.5222
+Folgekäufe   0.26726   1.00000
+            0.5222      .
+                                      Top 5 Produkte mit den meisten Folgekäufen
+
+  Obs  Produkt  Gesamt_Folgekauf
+    1  Pumpe C                 9
+    2  Pumpe A                 5
+    3  Pumpe B                 2
+

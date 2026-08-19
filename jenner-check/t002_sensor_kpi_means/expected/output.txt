@@ -1,0 +1,53 @@
+                                              Durchschnittswerte je Pumpe
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : Drehzahl (RPM)
+
+                                                           N
+                                                pumpe    Obs       Mean
+                                                -----------------------
+                                                A          5      966.0
+                                                B          5      965.4
+                                                -----------------------
+
+                                                Analysis Variable : Spannung (Volt)
+
+                                                           N
+                                                pumpe    Obs       Mean
+                                                -----------------------
+                                                A          5      394.0
+                                                B          5      389.8
+                                                -----------------------
+
+                                                Analysis Variable : Durchflussmenge (Liter/Minute)
+
+                                                           N
+                                                pumpe    Obs       Mean
+                                                -----------------------
+                                                A          5      200.0
+                                                B          5      233.0
+                                                -----------------------
+
+                                                 Analysis Variable : Motortemperatur
+
+                                                            N
+                                                 pumpe    Obs      Mean
+                                                 ----------------------
+                                                 A          5      36.4
+                                                 B          5      36.4
+                                                 ----------------------
+
+                                          Pumpenauslastung (Summe Durchfluss)
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : Durchflussmenge (Liter/Minute)
+
+                                                            N
+                                                 pumpe    Obs       Sum
+                                                 ----------------------
+                                                 A          5      1000
+                                                 B          5      1165
+                                                 ----------------------
+

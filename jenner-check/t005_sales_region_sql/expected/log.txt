@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA verkaufsanalyse
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote verkaufsanalyse (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table region_summe created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=region_summe
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

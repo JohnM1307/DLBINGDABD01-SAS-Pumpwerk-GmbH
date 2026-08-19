@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sensor_outlier_iqr",
+  "source_file": "Sensordatenanalyse.sas",
+  "source_blob_sha": "7d0016887a1111ee737983217412fa5e88adbfaf",
+  "source_commit": "88a61a208f7ddf08c1c12b7a83ac779409f269e1",
+  "notes": "Steps 1-4 of Sensordatenanalyse.sas: import Pumpe A/B sensor data, combine, compute 1.0*IQR bounds per sensor channel, flag anomalies with recommendations, print. PROC IMPORT (xlsx) replaced with inline DATALINES sampled directly from sensordaten_produktion_pumpwerk_pumpeA/B.xlsx (same columns/units, including the RPM/flow spike row that the original script's IQR logic is designed to catch)."
+}

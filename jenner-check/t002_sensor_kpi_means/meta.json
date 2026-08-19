@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sensor_kpi_means",
+  "source_file": "Sensordatenanalyse.sas",
+  "source_blob_sha": "7d0016887a1111ee737983217412fa5e88adbfaf",
+  "source_commit": "88a61a208f7ddf08c1c12b7a83ac779409f269e1",
+  "notes": "Section 12 (KPI-Dashboard) of Sensordatenanalyse.sas: PROC MEANS CLASS pumpe averages per sensor channel, then a second PROC MEANS for total Durchflussmenge per pump. Inline DATALINES sampled from both pump Excel sheets, same column names/units."
+}
